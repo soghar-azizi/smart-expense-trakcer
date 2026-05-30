@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "montserrat";
+  src: url(../src/assets/Montserrat/static/Montserrat-Bold.ttf);
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: "montserrat";
+  src: url(../src/assets/Montserrat/static/Montserrat-Light.ttf);
+  font-weight: 400;
+}
